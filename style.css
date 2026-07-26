@@ -1,0 +1,39 @@
+.music-player {
+    margin-top: 25px;
+    background: rgba(255,255,255,0.5);
+    padding: 20px;
+    border-radius: 25px;
+    animation: float 3s infinite;
+}
+
+.music-player h2 {
+    color: white;
+    font-size: 22px;
+}
+
+.music-player button {
+    margin: 10px;
+    padding: 12px 20px;
+    border-radius: 20px;
+    border: none;
+    background: white;
+    color: #ff69b4;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.music-player button:hover {
+    transform: scale(1.1);
+}
+
+.note {
+    color: white;
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+@keyframes float {
+    50% {
+        transform: translateY(-10px);
+    }
+}
